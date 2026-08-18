@@ -1,0 +1,29 @@
+# def square2(num):
+#     return num**2
+
+# res = square2(6)
+# print(res)
+
+# def add(num1, num2):
+#     return num1 + num2
+
+# print(add(4, 5))
+
+# def multiply(p1 ,p2):
+#     return p1*p2
+
+# print(multiply(8, 5))
+
+# print(multiply("Hi", 5))
+
+import math
+
+def stats(radius):
+    area = math.pi * radius ** 2
+    circumference = 2 * math.pi * radius
+    return area, circumference
+
+area, cir = stats(5)
+a = round(area, 2)
+print('area = ', a)
+print('cir = ',cir)

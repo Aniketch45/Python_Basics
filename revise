@@ -16,14 +16,36 @@
 
 # print(multiply("Hi", 5))
 
-import math
+# import math
 
-def stats(radius):
-    area = math.pi * radius ** 2
-    circumference = 2 * math.pi * radius
-    return area, circumference
+# def stats(radius):
+#     area = math.pi * radius ** 2
+#     circumference = 2 * math.pi * radius
+#     return area, circumference
 
-area, cir = stats(5)
-a = round(area, 2)
-print('area = ', a)
-print('cir = ',cir)
+# area, cir = stats(5)
+# a = round(area, 2)
+# print('area = ', a)
+# print('cir = ',cir) 
+
+# def sum_all(*args):
+#     return sum(args)
+
+# print(sum_all(1,2,3,4,5,6))
+
+# def func2(**kwargs):
+#         for key, value in kwargs.items():
+#                 print(f"{key} : {value}")
+                
+
+# func2(name = "Aniket", age = "21")
+# func2(name = "Raju")
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+fact = factorial(5)
+print(fact)

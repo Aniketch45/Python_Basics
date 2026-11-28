@@ -168,3 +168,26 @@ l2=[55,6,66,74,34]
    
     # word=len(i)
     # print(i,word)
+
+
+ingredients = ['ginger', 'cardemon', 'black Tea']
+ingredients.append('Milk')
+print(f"All ingredients : {ingredients}")
+
+# ingredients.remove('ginger')
+# print(f"All ingredients : {ingredients}")
+
+# last_element = ingredients.pop()
+# print(f"last elemnt removed : {last_element}")
+
+ingredients.reverse()
+print(f"All ingredients : {ingredients}")
+
+sugar_level = [1,2,3,5,6,8,99,4,6,2]
+
+print(f"Maximum sugar level : {max(sugar_level)}")
+print(f"Minimum sugar level : {min(sugar_level)}")
+
+tea_type = ['cardmon','cappachio']
+tea_type = tea_type.replace('card','hhsf')
+print(f'tea_type')
